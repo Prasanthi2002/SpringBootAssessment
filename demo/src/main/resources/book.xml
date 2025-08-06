@@ -1,0 +1,17 @@
+<List>
+  <item>
+    <bookId>101</bookId>
+    <name>Java Tutorials</name>
+    <writer>Krishna</writer>
+  </item>
+  <item>
+    <bookId>102</bookId>
+    <name>Spring Tutorials</name>
+    <writer>Mahesh</writer>
+  </item>
+  <item>
+    <bookId>103</bookId>
+    <name>Angular Tutorials</name>
+    <writer>Shiva</writer>
+  </item>
+</List>
